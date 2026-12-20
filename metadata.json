@@ -1,0 +1,6 @@
+{
+  "name": "Shark Rush",
+  "description": "An endless underwater shark runner where you eat small fish to stay alive while dodging whales, sea creatures, and human fishing hooks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
